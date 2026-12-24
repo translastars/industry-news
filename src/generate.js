@@ -999,6 +999,7 @@ body{font-family:'Montserrat',-apple-system,sans-serif;background:#f7f5f2;color:
       <span class="logo-text">TranslaStars <span>News</span></span>
     </a>
     <nav>
+      <a href="editorial/" style="color:#522D6D;font-weight:800" target="_blank" rel="noopener">Original Stories</a>
       <a href="#top-stories">Top Stories</a>
       ${hasTsBlog ? '<a href="#ts-blog">Our Blog</a>' : ''}
       <a href="#Localization-Industry">Industry</a>
@@ -1019,6 +1020,7 @@ body{font-family:'Montserrat',-apple-system,sans-serif;background:#f7f5f2;color:
   </div>
 </section>
 <div class="container">
+<section aria-label="Original stories" style="margin:24px 0;padding:24px;background:#fff;border-left:5px solid #FF6B00;border-radius:10px"><span style="font-size:12px;text-transform:uppercase;letter-spacing:1px;color:#522D6D;font-weight:800">TranslaStars Editorial</span><h2 style="margin:5px 0;color:#522D6D;font-size:24px">Original stories</h2><p style="margin:0 0 10px">Our own reporting and analysis, with primary sources and practical context for language professionals.</p><a href="editorial/" target="_blank" rel="noopener" style="font-weight:700;color:#522D6D">Explore TranslaStars stories →</a></section>
 <div class="sbar">
   <span class="lb">Sources</span>
   ${SRC.map(s => `<span class="pill"><span class="dot" style="background:${s.color}"></span>${s.name}</span>`).join('')}
