@@ -37,6 +37,7 @@ const https = require('https');
 const http = require('http');
 const fs = require('fs');
 const path = require('path');
+const {loadStories,renderStories,css:editorialCss}=require('./editorial');
 
 const OUT = path.join(__dirname, '..', 'docs');
 const DATA = path.join(__dirname, '..', 'data');
@@ -887,6 +888,8 @@ async function gen() {
   }
   const hasTsBlog = tsBlogRest.length > 0;
 
+  const originalStories=loadStories(OUT);
+
   // ── HTML (v2.3) ──
   const h = `<!DOCTYPE html>
 <html lang="en">
@@ -894,9 +897,9 @@ async function gen() {
 <meta charset="UTF-8">
 <meta name="viewport" content="width=device-width, initial-scale=1.0">
 <title>TranslaStars Industry News</title>
-<meta name="description" content="Daily curated news for language, localization, and AI professionals.">
+<meta name="description" content="Original editorial analysis and daily curated news for language, localization, and AI professionals.">
 <meta property="og:title" content="TranslaStars Industry News">
-<meta property="og:description" content="Curated daily for localization & AI professionals.">
+<meta property="og:description" content="Original stories and daily news for localization & AI professionals.">
 <meta property="og:url" content="${SITE}">
 <link rel="shortcut icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 100 100'%3E%3Ctext y='.9em' font-size='90'%3E📰%3C/text%3E%3C/svg%3E">
 <link rel="preconnect" href="https://fonts.googleapis.com">
@@ -989,17 +992,17 @@ body{font-family:'Montserrat',-apple-system,sans-serif;background:#f7f5f2;color:
 .ft a:hover{text-decoration:underline}
 .ft p{font-size:12px;line-height:1.8}
 .ft .pw{margin-top:8px;padding-top:8px;border-top:1px solid rgba(255,255,255,.08);font-size:11px;opacity:.5}
+${editorialCss}
 </style>
 </head>
 <body>
 <header class="masthead">
   <div class="mh">
     <a href="${SITE}" class="logo">
-      <svg viewBox="0 0 32 32" fill="none"><rect width="32" height="32" rx="6" fill="#522D6D"/><text x="16" y="22" text-anchor="middle" fill="white" font-family="Arial" font-weight="bold" font-size="16">TS</text></svg>
-      <span class="logo-text">TranslaStars <span>News</span></span>
+      <img class="ts-real-logo" src="editorial/translastars-logo.webp" alt="TranslaStars"><span class="logo-text"><span>News</span></span>
     </a>
     <nav>
-      <a href="editorial/" style="color:#522D6D;font-weight:800" target="_blank" rel="noopener">Original Stories</a>
+      <a href="editorial/" style="color:#522D6D;font-weight:800">Original Stories</a>
       <a href="#top-stories">Top Stories</a>
       ${hasTsBlog ? '<a href="#ts-blog">Our Blog</a>' : ''}
       <a href="#Localization-Industry">Industry</a>
@@ -1012,7 +1015,7 @@ body{font-family:'Montserrat',-apple-system,sans-serif;background:#f7f5f2;color:
 </header>
 <section class="hero">
   <h1>Industry News</h1>
-  <p class="tag">Curated daily for language, localization &amp; AI professionals</p>
+  <p class="tag">Original stories and curated news for language, localization &amp; AI professionals</p>
   <div class="meta">
     <span>${fmtDate(today)}</span>
     <span>${unique.length} articles</span>
@@ -1020,7 +1023,7 @@ body{font-family:'Montserrat',-apple-system,sans-serif;background:#f7f5f2;color:
   </div>
 </section>
 <div class="container">
-<section aria-label="Original stories" style="margin:24px 0;padding:24px;background:#fff;border-left:5px solid #FF6B00;border-radius:10px"><span style="font-size:12px;text-transform:uppercase;letter-spacing:1px;color:#522D6D;font-weight:800">TranslaStars Editorial</span><h2 style="margin:5px 0;color:#522D6D;font-size:24px">Original stories</h2><p style="margin:0 0 10px">Our own reporting and analysis, with primary sources and practical context for language professionals.</p><a href="editorial/" target="_blank" rel="noopener" style="font-weight:700;color:#522D6D">Explore TranslaStars stories →</a></section>
+${renderStories(originalStories)}
 <div class="sbar">
   <span class="lb">Sources</span>
   ${SRC.map(s => `<span class="pill"><span class="dot" style="background:${s.color}"></span>${s.name}</span>`).join('')}
