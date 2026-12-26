@@ -1,5 +1,27 @@
 [
   {
+    "slug": "translastars-awards-2026-results",
+    "title": "TranslaStars Awards 2026: Phrase and Trados Studio lead the community vote",
+    "dek": "More than 300 category ballots from 30 countries reveal which language technology tools and industry terms stood out in the 2026 TranslaStars community polls.",
+    "image": "awards-2026-news-cover.png",
+    "alt": "Illustrative glass award trophy in a bright professional conference setting",
+    "category": "TranslaStars · Company news",
+    "date": "2026-12-26",
+    "dateLabel": "26 December 2026",
+    "readingTime": "3 min read"
+  },
+  {
+    "slug": "translastats-2026-language-industry-jobs-report",
+    "title": "What 9,346 job ads tell us about the language industry in 2026",
+    "dek": "The first TranslaStats year-end report covers 1 July to 21 December, examining advertised roles, skills, locations, working arrangements and disclosed pay across five sources.",
+    "image": "translastats-2026-news-cover.png",
+    "alt": "Illustrative researchers reviewing printed charts and a world map",
+    "category": "TranslaStars · Research",
+    "date": "2026-12-26",
+    "dateLabel": "26 December 2026",
+    "readingTime": "4 min read"
+  },
+  {
     "title": "Why Europe still needs translation infrastructure in the AI era",
     "dek": "A new EU procurement, a billion translation requests and two research studies reveal why reliable multilingual operations depend on far more than choosing a language model.",
     "slug": "europe-translation-infrastructure-ai",
