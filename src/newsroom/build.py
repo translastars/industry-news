@@ -15,11 +15,22 @@ cats=['AI & Technology','Jobs & Market Intelligence','Industry & Business','Lang
 E=lambda v:html.escape(str(v),quote=True)
 U=lambda v:urllib.parse.quote(v,safe='')
 def date(s):return datetime.date.fromisoformat(s).strftime('%d %B %Y').lstrip('0')
+# Editorial emphasis is phrase-level, never whole paragraphs. Longer matches win
+# so a repeated or overlapping phrase cannot produce nested strong tags.
+emphasis=[
+ 'TranslaStats','9,346 distinct advertisements','Communication appeared in 2,077','AI in 1,179','attention to detail in 883','terminology in 868','Automation appeared in 214','keyword mentions','AI literacy','language quality','stakeholder communication','process design','multilingual workflow','1,590 advertisements','17% of this dataset','7,734 as onsite and 22 as hybrid','captured advertisements, not hires','deduplicated by title, employer and location',
+ 'UK public-service interpreters','Ministry of Justice language services framework','more than 335 signatories','47 spoken and signed languages','short-notice cancellations','economic viability','appropriately qualified linguists','operational risks','did not organise or independently verify','government response',
+ 'Lokono First Words','early 2027','105 core words','16 chapters','vocabulary game, alphabet charts, teaching materials and workbooks','minority and endangered languages','Community involvement','localisation professionals','community priorities','other Indigenous languages',
+ 'legal-language services','CDT/2026/OP/0008 (LEG26-SCEN)','29 January 2027','full post-editing','light post-editing','CATE27 translation technology procurement','legal linguistic revision','subject-matter expertise','4 January 2027','895806-2026','Funding and Tenders Portal',
+ 'LocIn AI','CAT Tools List','228 tools','command-line workflow','i18next-based string extraction','project glossaries','source-code context','MIT-licensed CLI','placeholders, missing keys and interface layout issues','right-to-left rendering','native-language review','200 strings and 200 translations','US$10 per month','separately purchased credits','software delivery and testing','not a hands-on test'
+]
 def highlight(p):
- t=E(p)
- for k in ['TranslaStats','9,346','AI literacy','stakeholder communication','process design','1,590 advertisements','17%','more than 335 signatories','47 spoken and signed languages','short-notice cancellations','qualified linguists','Lokono First Words','105 core words','16 chapters','Community involvement','29 January 2027','full post-editing','light post-editing','legal linguistic revision','4 January 2027','228 tools','source-code context','MIT-licensed CLI','native-language review','US$10 per month']:
-  t=t.replace(E(k),'<strong>'+E(k)+'</strong>',1)
- return t
+ import re
+ pattern=re.compile('|'.join(re.escape(k) for k in sorted(emphasis,key=len,reverse=True)),re.IGNORECASE)
+ parts=[]; pos=0
+ for match in pattern.finditer(p):
+  parts.extend([E(p[pos:match.start()]),'<strong>'+E(match.group())+'</strong>']);pos=match.end()
+ parts.append(E(p[pos:]));return ''.join(parts)
 def head(title,dek,img,url,article=None):
  meta='<meta name="robots" content="noindex,nofollow">' if preview else f'<link rel="canonical" href="{E(url)}">'
  schema=''
@@ -35,7 +46,7 @@ def card(s,cls='card',arch=False):
  url=archive_base+s['slug']+'.html' if arch else 'stories/'+s['slug']+'.html'
  im=archive_base+s['image'] if arch else 'assets/'+s['image']
  cls+= ' portrait' if s['image']=='interpreters.jpg' else ''
- return f'<article class="{cls}" data-cat="{E(s["category"]+((" | Education & Careers") if s["slug"]=="what-language-employers-are-looking-for-2027" else ""))}" data-search="{E((s["title"]+" "+s["dek"]+" "+s["author"]).lower())}"><a href="{E(url)}"><img loading="lazy" src="{E(im)}" alt="{E(s["alt"])}"></a><div class="hero-text"><div class="kicker">{E(s["category"])} · {E(s["kind"])}</div><h2 class="title"><a href="{E(url)}">{E(s["title"])}</a></h2><p class="dek">{E(s["dek"])}</p><div class="meta">{E(s["author"])} · {date(s["date"])}</div></div></article>'
+ return f'<article class="{cls}" data-cat="{E(s["category"]+((" | Education & Careers") if s["slug"]=="what-language-employers-are-looking-for-2027" else ""))}" data-search="{E((s["title"]+" "+s["dek"]+" "+s["author"]).lower())}"><a href="{E(url)}"><img loading="lazy" src="{E(im)}" alt="{E(s["alt"])}"></a><div class="hero-text"><div class="kicker">{E(s["category"])} · {E(s["kind"])}</div><h2 class="title"><a href="{E(url)}">{E(s["title"])}</a></h2><p class="dek">{highlight(s["dek"])}</p><div class="meta">{E(s["author"])} · {date(s["date"])}</div></div></article>'
 js='''<script>(()=>{const box=document.querySelector("#search"),main=document.querySelector("main"),topic=new URLSearchParams(location.search).get("topic"),status=document.querySelector("#filter-status"),cards=[...document.querySelectorAll(".all-grid article")];if(!box)return;function update(){const q=box.value.toLowerCase().trim();main.classList.toggle("filtered",Boolean(q||topic));let n=0;for(const c of cards){const ok=(!q||c.dataset.search.includes(q))&&(!topic||c.dataset.cat.split(" | ").includes(topic));c.hidden=!ok;if(ok)n++}status.textContent=(topic?topic+" · ":"")+n+" "+(n===1?"story":"stories");document.querySelector("#no-results").hidden=n!==0;}box.addEventListener("input",update);update()})();</script>'''
 lead=stories[0];side=[stories[1],stories[4]];rest=[stories[2],stories[3]]
 badge='<div class="badge">Editorial pilot · 5 new draft stories for review. Existing public website remains unchanged.</div>' if preview else ''
@@ -50,7 +61,7 @@ for s in stories:
  body=''.join((f'<h2>{E(h)}</h2>' if h else '')+f'<p>{highlight(p)}</p>' for h,p in s['body'])
  sources=''.join(f'<li><a href="{E(link)}" target="_blank" rel="noopener">{E(label)}</a></li>' for label,link in s['sources'])
  art_badge='<p class="badge">Draft editorial pilot · for review before publication on the main news page.</p>' if preview else ''
- article=head(s['title'],s['dek'],base+'assets/'+s['image'],url,s)+f'<body>{header("../")}<main class="story"><div class="kicker">{E(s["category"])} · {E(s["kind"])}</div><h1>{E(s["title"])}</h1><p class="dek">{E(s["dek"])}</p><p class="meta">{E(s["author"])} · {date(s["date"])} · {max(2, sum(len(p.split()) for h,p in s["body"])//180+1)} min read</p>{art_badge}{share()}<div class="cover"><img src="../assets/{E(s["image"])}" alt="{E(s["alt"])}"></div><p class="caption">AI-generated editorial illustration by TranslaStars News; not a photograph of the reported event.</p><div class="body">{body}</div><section class="sources"><h2>Sources &amp; further reading</h2><ul>{sources}</ul></section>{share("-bottom")}<p><a href="../index.html">Back to today’s edition</a></p></main>{footer()}'
+ article=head(s['title'],s['dek'],base+'assets/'+s['image'],url,s)+f'<body>{header("../")}<main class="story"><div class="kicker">{E(s["category"])} · {E(s["kind"])}</div><h1>{E(s["title"])}</h1><p class="dek">{highlight(s["dek"])}</p><p class="meta">{E(s["author"])} · {date(s["date"])} · {max(2, sum(len(p.split()) for h,p in s["body"])//180+1)} min read</p>{art_badge}{share()}<div class="cover"><img src="../assets/{E(s["image"])}" alt="{E(s["alt"])}"></div><p class="caption">AI-generated editorial illustration by TranslaStars News; not a photograph of the reported event.</p><div class="body">{body}</div><section class="sources"><h2>Sources &amp; further reading</h2><ul>{sources}</ul></section>{share("-bottom")}<p><a href="../index.html">Back to today’s edition</a></p></main>{footer()}'
  article+='''<script>for(const suffix of ["","-bottom"]){let b=document.getElementById("copy-link"+suffix),m=document.getElementById("share-status"+suffix),s=document.getElementById("native-share"+suffix);b.addEventListener("click",async()=>{try{await navigator.clipboard.writeText(location.href);m.textContent="Link copied."}catch(e){window.prompt("Copy this link",location.href)}});if(navigator.share){s.hidden=false;s.onclick=()=>navigator.share({title:document.title,url:location.href}).catch(()=>{})}}</script></body></html>'''
  (out/'stories'/f'{s["slug"]}.html').write_text(article)
 print('Generated',len(stories),'pilot stories and archive links')
