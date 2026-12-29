@@ -1,69 +1,234 @@
 [
   {
-    "slug":"what-language-employers-are-looking-for-2027",
-    "category":"Jobs & Market Intelligence","kind":"Data analysis","author":"Alfonso González Bartolessis","date":"2026-12-29","image":"jobs.jpg","alt":"Illustration of two professionals reviewing a chart in a city office",
-    "title":"Beyond AI: what language employers are actually looking for",
-    "dek":"Our analysis of 9,346 job advertisements puts technology into perspective. Communication, attention to detail and terminology are still visible alongside AI skills.",
-    "body":[
-      ["", "As language professionals plan their next career move, the temptation is to ask which AI tool they should learn. Our latest TranslaStats dataset suggests that the more useful question is how technology fits into the work employers describe."],
-      ["What the advertisements mention", "In the period from 1 July to 21 December 2026, TranslaStats recorded 9,346 distinct advertisements. Communication appeared in 2,077, AI in 1,179, attention to detail in 883 and terminology in 868. Automation appeared in 214. These are keyword mentions, not necessarily mandatory requirements, and an advertisement may contain more than one term."],
-      ["The practical lesson", "For a career plan, combining AI literacy with language quality, stakeholder communication and process design is more promising than treating a single tool as an entire professional identity. A strong portfolio could show how a multilingual workflow is built, checked and measured, rather than only showing a fluent output."],
-      ["A closer look at work arrangements", "Only 1,590 advertisements were labelled remote (17% of this dataset). The report records 7,734 as onsite and 22 as hybrid. The labels depend on the original postings and do not establish actual work arrangements. Professionals should check location conditions rather than assuming an online job can be done from anywhere."],
-      ["How to read these numbers", "TranslaStars operates the Jobs Board and produced the TranslaStats report. Its archive starts in July; December is partial. Posts from five sources were deduplicated by title, employer and location. The results describe captured advertisements, not hires, salaries across the sector or the entire labour market. Explore the data and compare opportunities with your own goals."]
+    "slug": "what-language-employers-are-looking-for-2027",
+    "category": "Jobs & Market Intelligence",
+    "kind": "Data analysis",
+    "author": "Alfonso González Bartolessis",
+    "date": "2026-12-29",
+    "image": "jobs.jpg",
+    "alt": "Illustration of two professionals reviewing a chart in a city office",
+    "title": "Beyond AI: what language employers are actually looking for",
+    "dek": "Our analysis of 9,346 job advertisements puts technology into perspective. Communication, attention to detail and terminology are still visible alongside AI skills.",
+    "body": [
+      [
+        "",
+        "As language professionals plan their next career move, the temptation is to ask which AI tool they should learn. Our latest TranslaStats dataset suggests that the more useful question is how technology fits into the work employers describe."
+      ],
+      [
+        "What the advertisements mention",
+        "In the period from 1 July to 21 December 2026, TranslaStats recorded 9,346 distinct advertisements. Communication appeared in 2,077, AI in 1,179, attention to detail in 883 and terminology in 868. Automation appeared in 214. These are keyword mentions, not necessarily mandatory requirements, and an advertisement may contain more than one term."
+      ],
+      [
+        "The practical lesson",
+        "For a career plan, combining AI literacy with language quality, stakeholder communication and process design is more promising than treating a single tool as an entire professional identity. A strong portfolio could show how a multilingual workflow is built, checked and measured, rather than only showing a fluent output."
+      ],
+      [
+        "A closer look at work arrangements",
+        "Only 1,590 advertisements were labelled remote (17% of this dataset). The report records 7,734 as onsite and 22 as hybrid. The labels depend on the original postings and do not establish actual work arrangements. Professionals should check location conditions rather than assuming an online job can be done from anywhere."
+      ],
+      [
+        "How to read these numbers",
+        "TranslaStars operates the Jobs Board and produced the TranslaStats report. Its archive starts in July; December is partial. Posts from five sources were deduplicated by title, employer and location. The results describe captured advertisements, not hires, salaries across the sector or the entire labour market. Explore the data and compare opportunities with your own goals."
+      ]
     ],
-    "sources":[["TranslaStats 2026 report","https://translastats.translastars.com/annual-2026"],["TranslaStars research summary and methodology","https://translastars.github.io/industry-news/editorial/translastats-2026-language-industry-jobs-report.html"],["TranslaStars Jobs Board","https://jobs.translastars.com/"]]
+    "sources": [
+      [
+        "TranslaStats 2026 report",
+        "https://translastats.translastars.com/annual-2026"
+      ],
+      [
+        "TranslaStars research summary and methodology",
+        "https://translastars.github.io/industry-news/editorial/translastats-2026-language-industry-jobs-report.html"
+      ],
+      [
+        "TranslaStars Jobs Board",
+        "https://jobs.translastars.com/"
+      ]
+    ],
+    "summary_terms": [
+      "9,346 job advertisements",
+      "Communication, attention to detail and terminology",
+      "AI skills"
+    ]
   },
   {
-    "slug":"uk-court-interpreters-contract-terms",
-    "category":"Industry & Business","kind":"News analysis","author":"TranslaStars Editorial","date":"2026-12-29","image":"interpreters.jpg","alt":"Illustrative image of interpreters outside a London court, with editorial headline",
-    "title":"UK court interpreters challenge new contract terms",
-    "dek":"A collective letter raises concerns about remuneration, cancelled assignments and travel. What matters for the sustainability of public-service language access?",
-    "body":[
-      ["","An open letter by UK public-service interpreters challenges the practical impact of a Ministry of Justice language services framework that took effect in October 2026. A notice published by the Chartered Institute of Linguists on 22 December reported more than 335 signatories, working across 47 spoken and signed languages, before the 27 December deadline."],
-      ["Why cancellation policy matters","The letter identifies disputes about payments for short-notice cancellations, travel, the classification of complex assignments and discretionary uplifts. In court interpreting, a reserved assignment can block a significant period of a professional's working day, even when the hearing does not go ahead. A payment structure therefore influences the economic viability of accepting bookings, not just the price of an individual hour."],
-      ["A question of capacity","From a service-design perspective, procurement decisions need to balance spending with the ability to recruit and retain appropriately qualified linguists. A model that is inexpensive on paper may still create operational risks if qualified people cannot sustainably accept work."],
-      ["What remains unknown","CIOL explicitly states that it did not organise or independently verify the open letter. The concerns and signature count are attributed to the initiative, not presented as verified outcomes or a Ministry response. The final number of signatures and any subsequent government response were not confirmed for this article."]
+    "slug": "uk-court-interpreters-contract-terms",
+    "category": "Industry & Business",
+    "kind": "News analysis",
+    "author": "Alfonso González Bartolessis",
+    "date": "2026-12-29",
+    "image": "interpreters.jpg",
+    "alt": "Illustrative image of interpreters outside a London court, with editorial headline",
+    "title": "UK court interpreters challenge new contract terms",
+    "dek": "A collective letter raises concerns about remuneration, cancelled assignments and travel. What matters for the sustainability of public-service language access?",
+    "body": [
+      [
+        "",
+        "An open letter by UK public-service interpreters challenges the practical impact of a Ministry of Justice language services framework that took effect in October 2026. A notice published by the Chartered Institute of Linguists on 22 December reported more than 335 signatories, working across 47 spoken and signed languages, before the 27 December deadline."
+      ],
+      [
+        "Why cancellation policy matters",
+        "The letter identifies disputes about payments for short-notice cancellations, travel, the classification of complex assignments and discretionary uplifts. In court interpreting, a reserved assignment can block a significant period of a professional's working day, even when the hearing does not go ahead. A payment structure therefore influences the economic viability of accepting bookings, not just the price of an individual hour."
+      ],
+      [
+        "A question of capacity",
+        "From a service-design perspective, procurement decisions need to balance spending with the ability to recruit and retain appropriately qualified linguists. A model that is inexpensive on paper may still create operational risks if qualified people cannot sustainably accept work."
+      ],
+      [
+        "What remains unknown",
+        "CIOL explicitly states that it did not organise or independently verify the open letter. The concerns and signature count are attributed to the initiative, not presented as verified outcomes or a Ministry response. The final number of signatures and any subsequent government response were not confirmed for this article."
+      ]
     ],
-    "sources":[["Chartered Institute of Linguists, 22 December: UK public-service interpreters' open letter","https://www.ciol.org.uk/news/uk-public-service-interpreters-open-letter"]]
+    "sources": [
+      [
+        "Chartered Institute of Linguists, 22 December: UK public-service interpreters' open letter",
+        "https://www.ciol.org.uk/news/uk-public-service-interpreters-open-letter"
+      ]
+    ],
+    "summary_terms": [
+      "remuneration",
+      "cancelled assignments",
+      "public-service language access"
+    ]
   },
   {
-    "slug":"guyana-lokono-language-digital-learning",
-    "category":"Languages & Culture","kind":"News analysis","author":"TranslaStars Editorial","date":"2026-12-29","image":"lokono.jpg","alt":"Editorial illustration of a family using a tablet together in a tropical community setting",
-    "title":"Guyana turns to digital learning to help preserve Lokono",
-    "dek":"A planned app and a wider set of learning materials show how localisation can support intergenerational language transmission.",
-    "body":[
-      ["","Guyana's Ministry of Amerindian Affairs is developing an application called Lokono First Words, according to a 24 December report from the country's Department of Public Information. The ministry expects the application to become operational in early 2027, but it has not announced a confirmed launch date."],
-      ["A wider educational effort","The planned application introduces 105 core words in 16 chapters. It is being developed alongside a vocabulary game, alphabet charts, teaching materials and workbooks. Rather than offering translation alone, the initiative is designed to help young learners use and remember vocabulary."],
-      ["What language technology can contribute","For minority and endangered languages, digital tools can make learning materials accessible in new ways. But an app is only one part of language transmission. Community involvement, speaker input, appropriate orthography, pronunciation resources and access to learning remain essential. Localisation professionals can contribute technical and linguistic expertise while respecting community priorities."],
-      ["Beyond the app","The ministry says it intends to extend preservation efforts to other Indigenous languages once it has established and documented the Lokono materials. The relevant questions for future coverage will be how the resources are developed with communities, whether they are accessible, and how they are used in practice."]
+    "slug": "guyana-lokono-language-digital-learning",
+    "category": "Languages & Culture",
+    "kind": "News analysis",
+    "author": "Alfonso González Bartolessis",
+    "date": "2026-12-29",
+    "image": "lokono.jpg",
+    "alt": "Editorial illustration of a family using a tablet together in a tropical community setting",
+    "title": "Guyana turns to digital learning to help preserve Lokono",
+    "dek": "A planned app and a wider set of learning materials show how localisation can support intergenerational language transmission.",
+    "body": [
+      [
+        "",
+        "Guyana's Ministry of Amerindian Affairs is developing an application called Lokono First Words, according to a 24 December report from the country's Department of Public Information. The ministry expects the application to become operational in early 2027, but it has not announced a confirmed launch date."
+      ],
+      [
+        "A wider educational effort",
+        "The planned application introduces 105 core words in 16 chapters. It is being developed alongside a vocabulary game, alphabet charts, teaching materials and workbooks. Rather than offering translation alone, the initiative is designed to help young learners use and remember vocabulary."
+      ],
+      [
+        "What language technology can contribute",
+        "For minority and endangered languages, digital tools can make learning materials accessible in new ways. But an app is only one part of language transmission. Community involvement, speaker input, appropriate orthography, pronunciation resources and access to learning remain essential. Localisation professionals can contribute technical and linguistic expertise while respecting community priorities."
+      ],
+      [
+        "Beyond the app",
+        "The ministry says it intends to extend preservation efforts to other Indigenous languages once it has established and documented the Lokono materials. The relevant questions for future coverage will be how the resources are developed with communities, whether they are accessible, and how they are used in practice."
+      ]
     ],
-    "sources":[["Department of Public Information, Guyana, 24 December","https://dpi.gov.gy/digital-application-to-help-preserve-endangered-lokono-language/"]]
+    "sources": [
+      [
+        "Department of Public Information, Guyana, 24 December",
+        "https://dpi.gov.gy/digital-application-to-help-preserve-endangered-lokono-language/"
+      ]
+    ],
+    "summary_terms": [
+      "learning materials",
+      "localisation",
+      "intergenerational language transmission"
+    ]
   },
   {
-    "slug":"eu-legal-translation-post-editing-tender-2027",
-    "category":"Industry & Business","kind":"Procurement","author":"TranslaStars Editorial","date":"2026-12-29","image":"eu-legal.jpg","alt":"Illustration of a professional at a modern European institutional district",
-    "title":"EU legal translation tender highlights a market for post-editing and revision",
-    "dek":"The Translation Centre for the Bodies of the EU has issued a separate call covering legal translation, revision and light or full post-editing.",
-    "body":[
-      ["","The Translation Centre for the Bodies of the European Union published a call on 23 December for multiple framework contracts for legal-language services. The call, CDT/2026/OP/0008 (LEG26-SCEN), closes on 29 January 2027."],
-      ["More than a translation workflow","The tender covers translation with or without full post-editing, revision, modification and light post-editing for legal texts related to the institutions and bodies served by the centre. This is separate from the European Commission's CATE27 translation technology procurement."],
-      ["What it tells suppliers","The scope illustrates a distinction that matters for providers: supplying machine-assisted text is not the same service as completing legal linguistic revision. Different quality levels, processes and subject-matter expertise need to be accounted for. Candidates interested in the call should read the official tender documents and eligibility requirements rather than assuming that every legal linguist or translation agency qualifies."],
-      ["Dates to note","The centre says its Call for Tenders Portal will be accessible from 4 January 2027. Bidders should consult the authentic notice in the Official Journal, reference 895806-2026, and the Funding and Tenders Portal for the precise requirements and submission procedure."]
+    "slug": "eu-legal-translation-post-editing-tender-2027",
+    "category": "Industry & Business",
+    "kind": "Procurement",
+    "author": "Alfonso González Bartolessis",
+    "date": "2026-12-29",
+    "image": "eu-legal.jpg",
+    "alt": "Illustration of a professional at a modern European institutional district",
+    "title": "EU legal translation tender highlights a market for post-editing and revision",
+    "dek": "The Translation Centre for the Bodies of the EU has issued a separate call covering legal translation, revision and light or full post-editing.",
+    "body": [
+      [
+        "",
+        "The Translation Centre for the Bodies of the European Union published a call on 23 December for multiple framework contracts for legal-language services. The call, CDT/2026/OP/0008 (LEG26-SCEN), closes on 29 January 2027."
+      ],
+      [
+        "More than a translation workflow",
+        "The tender covers translation with or without full post-editing, revision, modification and light post-editing for legal texts related to the institutions and bodies served by the centre. This is separate from the European Commission's CATE27 translation technology procurement."
+      ],
+      [
+        "What it tells suppliers",
+        "The scope illustrates a distinction that matters for providers: supplying machine-assisted text is not the same service as completing legal linguistic revision. Different quality levels, processes and subject-matter expertise need to be accounted for. Candidates interested in the call should read the official tender documents and eligibility requirements rather than assuming that every legal linguist or translation agency qualifies."
+      ],
+      [
+        "Dates to note",
+        "The centre says its Call for Tenders Portal will be accessible from 4 January 2027. Bidders should consult the authentic notice in the Official Journal, reference 895806-2026, and the Funding and Tenders Portal for the precise requirements and submission procedure."
+      ]
     ],
-    "sources":[["Translation Centre: procurement notice LEG26-SCEN","https://www.cdt.europa.eu/en/call-tenders-cdt2026op0008-leg26-scen"],["TranslaStars analysis of the EU translation infrastructure tender","https://translastars.github.io/industry-news/editorial/europe-translation-infrastructure-ai.html"]]
+    "sources": [
+      [
+        "Translation Centre: procurement notice LEG26-SCEN",
+        "https://www.cdt.europa.eu/en/call-tenders-cdt2026op0008-leg26-scen"
+      ],
+      [
+        "TranslaStars analysis of the EU translation infrastructure tender",
+        "https://translastars.github.io/industry-news/editorial/europe-translation-infrastructure-ai.html"
+      ]
+    ],
+    "summary_terms": [
+      "legal translation",
+      "revision",
+      "light or full post-editing"
+    ]
   },
   {
-    "slug":"software-localization-ai-context-validation",
-    "category":"AI & Technology","kind":"Tool watch","author":"Alfonso González Bartolessis","date":"2026-12-29","image":"locin.jpg","alt":"Illustration of software developers inspecting a multilingual app on devices",
-    "title":"Software localisation shifts from translating strings to validating experiences",
-    "dek":"The addition of LocIn AI to our CAT Tools List highlights an increasingly important workflow: context-aware translation, automated checks and human review.",
-    "body":[
-      ["","TranslaStars has added LocIn AI to its CAT Tools List, which now contains 228 tools. The developer-focused service combines a cloud interface with a command-line workflow to extract strings, translate locale files and carry out validation."],
-      ["Context before translation","The product documentation describes i18next-based string extraction, project glossaries and tone settings, and translation with source-code context. These features address a familiar software localisation challenge: a short string can have different meanings depending on its role in the interface."],
-      ["Validation after translation","The separately published MIT-licensed CLI describes checks for placeholders, missing keys and interface layout issues, including right-to-left rendering. Automated checks can help teams catch mechanical issues before release. They do not prove semantic accuracy or cultural suitability; native-language review and testing are still important."],
-      ["Pricing and practical limits","At the time of writing, the supplier advertises a free plan for 200 strings and 200 translations, with up to three projects and 30 languages. The Pro workspace is advertised at US$10 per month. Some operations use separately purchased credits. The hosted service should not be confused with the open-source CLI."],
-      ["Why this matters","The wider opportunity for localisation professionals is to combine linguistic expertise with software delivery and testing. This article is a product and workflow observation based on public documentation, not a hands-on test, quality ranking or endorsement."]
+    "slug": "software-localization-ai-context-validation",
+    "category": "AI & Technology",
+    "kind": "Tool watch",
+    "author": "Alfonso González Bartolessis",
+    "date": "2026-12-29",
+    "image": "locin.jpg",
+    "alt": "Illustration of software developers inspecting a multilingual app on devices",
+    "title": "Software localisation shifts from translating strings to validating experiences",
+    "dek": "The addition of LocIn AI to our CAT Tools List highlights an increasingly important workflow: context-aware translation, automated checks and human review.",
+    "body": [
+      [
+        "",
+        "TranslaStars has added LocIn AI to its CAT Tools List, which now contains 228 tools. The developer-focused service combines a cloud interface with a command-line workflow to extract strings, translate locale files and carry out validation."
+      ],
+      [
+        "Context before translation",
+        "The product documentation describes i18next-based string extraction, project glossaries and tone settings, and translation with source-code context. These features address a familiar software localisation challenge: a short string can have different meanings depending on its role in the interface."
+      ],
+      [
+        "Validation after translation",
+        "The separately published MIT-licensed CLI describes checks for placeholders, missing keys and interface layout issues, including right-to-left rendering. Automated checks can help teams catch mechanical issues before release. They do not prove semantic accuracy or cultural suitability; native-language review and testing are still important."
+      ],
+      [
+        "Pricing and practical limits",
+        "At the time of writing, the supplier advertises a free plan for 200 strings and 200 translations, with up to three projects and 30 languages. The Pro workspace is advertised at US$10 per month. Some operations use separately purchased credits. The hosted service should not be confused with the open-source CLI."
+      ],
+      [
+        "Why this matters",
+        "The wider opportunity for localisation professionals is to combine linguistic expertise with software delivery and testing. This article is a product and workflow observation based on public documentation, not a hands-on test, quality ranking or endorsement."
+      ]
     ],
-    "sources":[["LocIn product documentation","https://locin.dev/docs"],["LocIn pricing","https://locin.dev/pricing"],["LocIn CLI repository","https://github.com/LocIn-AI/locin-cli"],["TranslaStars CAT Tools List","https://cat-tool-recommender.vercel.app/cat-tools-list/"]]
+    "sources": [
+      [
+        "LocIn product documentation",
+        "https://locin.dev/docs"
+      ],
+      [
+        "LocIn pricing",
+        "https://locin.dev/pricing"
+      ],
+      [
+        "LocIn CLI repository",
+        "https://github.com/LocIn-AI/locin-cli"
+      ],
+      [
+        "TranslaStars CAT Tools List",
+        "https://cat-tool-recommender.vercel.app/cat-tools-list/"
+      ]
+    ],
+    "summary_terms": [
+      "LocIn AI",
+      "context-aware translation",
+      "automated checks and human review"
+    ]
   }
 ]
